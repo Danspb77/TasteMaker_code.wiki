@@ -4,5 +4,6 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 # Welcome to TasteMaker Documentation!
-<a href="https://ibb.co/4K9gGQ5"><img src="https://i.ibb.co/QpzjR51/58467460394446ad84b3ab07129bb837-1.png" alt="58467460394446ad84b3ab07129bb837-1" border="0"></a>
+
+<a href="https://ibb.co/GRRNQ88"><img src="https://i.ibb.co/Zxx7zFF/12.png" alt="12" border="0"></a>
 
